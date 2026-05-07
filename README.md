@@ -1,10 +1,10 @@
-# The Modern Marketers — Claude Skills Library
+# The Modern Marketers Claude Skills Library
 
-Free Claude skills built for mid-to-senior marketers integrating AI into their workflows.
+Free Claude skills built for marketers to use AI in their workflows.
 
-Each skill is a plug-in for Claude that makes it significantly better at a specific marketing task. Think of them as trained specialists you can add to Claude on demand.
+Each skill helps Claude become significantly better at specific marketing taks.
 
-→ Newsletter: [themodernmarketers.co](https://themodernmarketers.co)
+Newsletter: [themodernmarketers.co](https://themodernmarketers.co/newsletter)
 
 ---
 
